@@ -17,12 +17,12 @@ GpayQr = qrcode.make(gpay_url)
 
 #downloading image as png
 phonepeQr.save('phonepeQr.png')
-# paytmQr.save('paytmQr.png')
-# GpayQr.save('GpayQr.png')
+paytmQr.save('paytmQr.png')
+GpayQr.save('GpayQr.png')
 
 #display qr
 phonepeQr.show()
-# paytmQr.show()
-# GpayQr.show()
+paytmQr.show()
+GpayQr.show()
 
 
